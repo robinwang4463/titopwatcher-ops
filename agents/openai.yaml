@@ -1,0 +1,4 @@
+interface:
+  display_name: "TiTopWatcher 运维"
+  short_description: "在 Linux 服务器上安装、启停 TiTopWatcher 并检查服务状态"
+  default_prompt: "使用 $titopwatcher-ops 确认目标服务器并安装 TiTopWatcher 主程序。"
